@@ -1,0 +1,95 @@
+.subscription-card-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0;
+  background: #f3f4f6;
+}
+
+.subscription-card {
+  background-color: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 24px rgba(37, 99, 235, 0.12);
+  border: 2px solid #6366f1;
+  max-width: 350px;
+  width: 100%;
+  padding: 28px 28px 24px 28px;
+  text-align: center;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.subscription-card:hover {
+  box-shadow: 0 12px 28px rgba(99, 102, 241, 0.25);
+  transform: translateY(-6px) scale(1.03);
+}
+
+.subscription-title {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #4338ca;
+  margin-bottom: 12px;
+}
+
+.subscription-price {
+  font-size: 2.3rem;
+  font-weight: bold;
+  color: #4f46e5;
+  margin: 0 0 14px 0;
+}
+
+.subscription-price .currency {
+  font-size: 1.2rem;
+  vertical-align: super;
+}
+
+.subscription-price .period {
+  font-size: 1rem;
+  color: #1e293b;
+}
+
+.subscription-description {
+  font-size: 1.05rem;
+  color: #64748b;
+  margin-bottom: 22px;
+}
+
+.subscription-features {
+  margin: 0 0 22px 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+}
+
+.feature-item {
+  color: #374151;
+  font-size: 1rem;
+  padding-left: 26px;
+  margin-bottom: 8px;
+  position: relative;
+}
+
+.feature-item::before {
+  content: "✔";
+  color: #22c55e;
+  font-weight: 600;
+  position: absolute;
+  left: 0;
+}
+
+.subscription-btn {
+  background: linear-gradient(90deg, #6366f1 50%, #2563eb 100%);
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  padding: 11px 0;
+  width: 100%;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(99,102,241,0.12);
+  transition: background 0.18s;
+}
+
+.subscription-btn:hover {
+  background: linear-gradient(90deg, #4338ca 40%, #1e40af 100%);
+}

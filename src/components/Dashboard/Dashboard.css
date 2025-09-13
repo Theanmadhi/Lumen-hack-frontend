@@ -1,0 +1,66 @@
+.dashboard-container {
+  max-width: 440px;
+  margin: 40px auto;
+  padding: 30px 25px;
+  background-color: #fff;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(37, 99, 235, 0.15);
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.dashboard-title {
+  font-size: 1.9rem;
+  color: #2563eb;
+  margin-bottom: 18px;
+  font-weight: 700;
+}
+
+.current-plan {
+  font-size: 1.25rem;
+  color: #1e40af;
+  margin-bottom: 30px;
+}
+
+.actions-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.btn {
+  flex: 1;
+  padding: 12px 0;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.25s ease;
+  color: #fff;
+}
+
+.upgrade-btn {
+  background-color: #4ade80; /* green */
+}
+
+.upgrade-btn:hover {
+  background-color: #22c55e;
+}
+
+.downgrade-btn {
+  background-color: #facc15; /* yellow */
+  color: #202020;
+}
+
+.downgrade-btn:hover {
+  background-color: #eab308;
+}
+
+.cancel-btn {
+  background-color: #ef4444; /* red */
+}
+
+.cancel-btn:hover {
+  background-color: #dc2626;
+}
